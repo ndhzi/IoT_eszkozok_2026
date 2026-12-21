@@ -22,7 +22,9 @@ Egy ESP32-re és Wokwi szimulátorra épülő okos kuka projekt, amely ultrahang
 1. Nyisd meg a projektet a [Wokwi-n](https://wokwi.com/projects/482919346286118913), és indítsd el a szimulációt.
 2. Kattints a HC-SR04 szenzorra, és a csúszkával állítsd a távolságot:
    * $100\text{ cm}$ vagy több: a kuka üres ($0\%$, `OK`).
+   ![Wokwi áramkör](assets/working_empty.png.png)
    * $20\text{ cm}$ vagy kevesebb: a kuka tele ($80\%+$, LED világít, `FULL - needs emptying`).
+   ![Wokwi áramkör](assets/working_full.png)
 3. A **Serial Monitor**-ban (`115200 baud`) követheted az aktuális értékeket.
 
 ## Főbb beállítások a kódban (`sketch.ino`)
